@@ -83,7 +83,7 @@ Built on Swarms SequentialWorkflow — 3 specialized agents working in sequence.
   tags: "defi,tokenomics,ethereum,solana,bsc,base,arbitrum,multichain,due-diligence,risk-analysis,rug-pull,investment,crypto",
   category: "finance",
   is_free: false,
-  price_usd: 29.99,
+  price_usd: 9.99,
   tokenized_on: true,
   ticker: "TKNOMICS",
   creator_wallet: process.env.CREATOR_WALLET_ADDRESS,
