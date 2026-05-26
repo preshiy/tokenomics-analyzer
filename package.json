@@ -1,0 +1,19 @@
+{
+  "name": "tokenomics-analyzer",
+  "version": "1.0.0",
+  "description": "3-agent tokenomics swarm: on-chain + whitepaper cross-reference",
+  "main": "agent.js",
+  "type": "module",
+  "scripts": {
+    "start": "node agent.js",
+    "publish-agent": "node publish.js",
+    "test": "node agent.js"
+  },
+  "keywords": ["defi", "tokenomics", "solana", "swarms", "ai-agent"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.0.0"
+  }
+}
